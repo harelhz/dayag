@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "dayag"
-version = "0.1.0"
+version = "0.2.0"
 description = "Phishing email analyzer for SOC analysts: sender authentication, spoofing, lookalike domains, malicious links and attachments, IOC export."
 readme = "README.md"
 license = "MIT"
